@@ -19,5 +19,7 @@
 
 * [@seanmeals](https://twitter.com/seanmeals)
 
+* [@kinugawamasato](https://twitter.com/kinugawamasato)
+
 
 
