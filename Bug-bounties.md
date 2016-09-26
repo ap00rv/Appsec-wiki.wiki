@@ -1,3 +1,14 @@
+## Publicly disclosed bugs on hackerone 
+
+[https://hackerone.com/hacktivity/new](https://hackerone.com/hacktivity/new)
+
+
+
+
+
+***
+
+
 ## Articles about successful bug submissions that either had a high impact or were unique in nature or exploitation method. 
 
 ***
