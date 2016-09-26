@@ -1,4 +1,4 @@
-## Articles about successful bug submissions that either have a high severity or were unique in nature or exploitation method. 
+## Articles about successful bug submissions that either had a high impact or were unique in nature or exploitation method. 
 
 ***
 
