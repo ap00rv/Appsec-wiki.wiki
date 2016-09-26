@@ -15,7 +15,7 @@
 
 
 
-## Blogs / articles 
+## Blogs
 
 ***
 
