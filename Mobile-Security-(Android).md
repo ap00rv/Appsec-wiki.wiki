@@ -4,3 +4,5 @@
 
 
 ## Articles/ Blogs 
+
+* [Intercepting HTTPS traffic of Android Nougat Applications](https://serializethoughts.com/2016/09/10/905/)
