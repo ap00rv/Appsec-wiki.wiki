@@ -1,21 +1,23 @@
 ### This page contains twitter account handles of researchers , bug bounty hunters and other awesome security people 
 
- [@dotchloe](https://twitter.com/dotchloe)
+*  [@dotchloe](https://twitter.com/dotchloe)
 
- [@binitamshah](https://twitter.com/binitamshah)
+* [@albinowax](https://twitter.com/albinowax)
 
- [@secfigo](https://twitter.com/secfigo)
+*  [@binitamshah](https://twitter.com/binitamshah)
 
-
- [@dinosn](https://twitter.com/dinosn)
-
-
-[@shahmeer_amir](https://twitter.com/shahmeer_amir)
-
-[@artsploit](https://twitter.com/artsploit)
+*  [@secfigo](https://twitter.com/secfigo)
 
 
-[@seanmeals](https://twitter.com/seanmeals)
+*  [@dinosn](https://twitter.com/dinosn)
+
+
+* [@shahmeer_amir](https://twitter.com/shahmeer_amir)
+
+* [@artsploit](https://twitter.com/artsploit)
+
+
+* [@seanmeals](https://twitter.com/seanmeals)
 
 
 
