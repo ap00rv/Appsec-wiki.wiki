@@ -37,6 +37,8 @@ and screenshot sessions too](https://www.bugreplay.com/)
 
 * [SSO openID attack tool] (https://n0where.net/single-sign-on-openid-attacker/) 
 
+* [Reflected file download checker Burp plugin] (https://github.com/onurkarasalihoglu/Reflected-File-Download-Checker-BurpSuite-Plugin)
+
 
 ***
 
