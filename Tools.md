@@ -1,5 +1,5 @@
 
-## List of tools and Burp/ZAP extension 
+## Tools and Burp/ZAP extension for web
 
 ***
 
@@ -33,5 +33,17 @@ and screenshot sessions too](https://www.bugreplay.com/)
 
 * [HTML5 XSS testing guide] (https://github.com/cure53/H5SC)
 
+* [python script that gathers all info from Shodan about an IP] (https://gist.github.com/achillean/f4bce0971b132f35d104a728d8d797f1)
+
+* [SSO openID attack tool] (https://n0where.net/single-sign-on-openid-attacker/) 
 
 
+***
+
+## Tools for android 
+
+* [Detect regex DOS vulns in Android apps ] (https://github.com/olivo/redos-detector)
+
+## Tools for iOS
+
+* [iOS security assessment tools] (http://www.kitploit.com/2016/12/idb-ios-app-security-assessment-tool.html)
