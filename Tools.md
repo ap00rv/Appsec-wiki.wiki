@@ -23,4 +23,15 @@ and screenshot sessions too](https://www.bugreplay.com/)
 
 * [Burp plugin for missing/weak CSP directives] (https://github.com/moloch--/CSP-Bypass)
 
+* [Google CSP evaluator tool] (https://csp-evaluator.withgoogle.com/)
+
+* [Flash hacking tool from Cure53] (https://github.com/cure53/Flashbang)
+
+* [Http request generator in many languages - Burp plugin] (https://github.com/h3xstream/http-script-generator)
+
+* [Tool for finding second order XSS vulns] (https://xsshunter.com/)
+
+* [HTML5 XSS testing guide] (https://github.com/cure53/H5SC)
+
+
 
