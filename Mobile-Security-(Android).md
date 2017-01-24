@@ -10,3 +10,5 @@
 ## Tools 
 
 * [Awesome Android Debug Bridge resources](https://github.com/mzlogin/awesome-adb/blob/master/README.en.md)
+
+* [Find secrets in android APKs automatically] (https://android.fallible.co/)
