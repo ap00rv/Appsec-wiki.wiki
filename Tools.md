@@ -39,6 +39,9 @@ and screenshot sessions too](https://www.bugreplay.com/)
 
 * [Reflected file download checker Burp plugin] (https://github.com/onurkarasalihoglu/Reflected-File-Download-Checker-BurpSuite-Plugin)
 
+* [Burp extender for web cache deception attacks] (https://www.trustwave.com/Resources/SpiderLabs-Blog/Airachnid--Web-Cache-Deception-Burp-Extender/)
+
+
 
 ***
 
