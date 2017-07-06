@@ -8,5 +8,6 @@
 
 [https://thehackerblog.com/](https://thehackerblog.com/)
 
+[Bug bounty forum AMAs](https://bugbountyforum.com/blogs/)
 
 
