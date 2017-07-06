@@ -21,9 +21,7 @@
 
 [http://brutelogic.com.br/blog/](http://brutelogic.com.br/blog/)
 
-[http://blog.portswigger.net/](http://blog.portswigger.net/) 
 
-[https://software-security.sans.org/blog](https://software-security.sans.org/blog)
 
 ## Github repos /wikis
 
