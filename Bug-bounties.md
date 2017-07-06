@@ -16,3 +16,4 @@
 
 
 [Paypal RCE](http://artsploit.blogspot.com/2016/08/pprce2.html)
+[Escalating XSS to SSRF and local file read](http://buer.haus/2017/06/29/escalating-xss-in-phantomjs-image-rendering-to-ssrflocal-file-read)
