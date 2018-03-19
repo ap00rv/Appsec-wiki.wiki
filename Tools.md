@@ -1,3 +1,7 @@
+## Recon tools 
+
+[massdns- a fast subdomain bruteforcing tool](https://github.com/blechschmidt/massdns)
+
 
 ## Tools and Burp/ZAP extension for web
 
@@ -15,31 +19,31 @@
 * [Record your screen, network traffic & JavaScript logs
 and screenshot sessions too](https://www.bugreplay.com/)
 
-* [Awesome static analysis tools] (https://github.com/mre/awesome-static-analysis)
+* [Awesome static analysis tools](https://github.com/mre/awesome-static-analysis)
 
-* [Burp smartbuster, a smart content discovery tool] (https://github.com/pathetiq/BurpSmartBuster)
+* [Burp smartbuster, a smart content discovery tool](https://github.com/pathetiq/BurpSmartBuster)
 
-* [Burpkit, nextgen plguin for Burp] (https://github.com/allfro/BurpKit)
+* [Burpkit, nextgen plguin for Burp](https://github.com/allfro/BurpKit)
 
-* [Burp plugin for missing/weak CSP directives] (https://github.com/moloch--/CSP-Bypass)
+* [Burp plugin for missing/weak CSP directives](https://github.com/moloch--/CSP-Bypass)
 
-* [Google CSP evaluator tool] (https://csp-evaluator.withgoogle.com/)
+* [Google CSP evaluator tool](https://csp-evaluator.withgoogle.com/)
 
-* [Flash hacking tool from Cure53] (https://github.com/cure53/Flashbang)
+* [Flash hacking tool from Cure53](https://github.com/cure53/Flashbang)
 
-* [Http request generator in many languages - Burp plugin] (https://github.com/h3xstream/http-script-generator)
+* [Http request generator in many languages - Burp plugin](https://github.com/h3xstream/http-script-generator)
 
-* [Tool for finding second order XSS vulns] (https://xsshunter.com/)
+* [Tool for finding second order XSS vulns](https://xsshunter.com/)
 
-* [HTML5 XSS testing guide] (https://github.com/cure53/H5SC)
+* [HTML5 XSS testing guide](https://github.com/cure53/H5SC)
 
-* [python script that gathers all info from Shodan about an IP] (https://gist.github.com/achillean/f4bce0971b132f35d104a728d8d797f1)
+* [python script that gathers all info from Shodan about an IP](https://gist.github.com/achillean/f4bce0971b132f35d104a728d8d797f1)
 
-* [SSO openID attack tool] (https://n0where.net/single-sign-on-openid-attacker/) 
+* [SSO openID attack tool](https://n0where.net/single-sign-on-openid-attacker/) 
 
-* [Reflected file download checker Burp plugin] (https://github.com/onurkarasalihoglu/Reflected-File-Download-Checker-BurpSuite-Plugin)
+* [Reflected file download checker Burp plugin](https://github.com/onurkarasalihoglu/Reflected-File-Download-Checker-BurpSuite-Plugin)
 
-* [Burp extender for web cache deception attacks] (https://www.trustwave.com/Resources/SpiderLabs-Blog/Airachnid--Web-Cache-Deception-Burp-Extender/)
+* [Burp extender for web cache deception attacks](https://www.trustwave.com/Resources/SpiderLabs-Blog/Airachnid--Web-Cache-Deception-Burp-Extender/)
 
 
 
