@@ -1,1 +1,3 @@
 [Oauth 2.0 security](https://www.ietf.org/id/draft-ietf-oauth-security-topics-05.txt)
+
+[Amazon S3 defense-in-depth measures](https://aws.amazon.com/blogs/security/how-to-use-bucket-policies-and-apply-defense-in-depth-to-help-secure-your-amazon-s3-data/?sc_channel=sm&sc_campaign=AWS_Security&sc_publisher=TWITTER&sc_country=Security%20&%20Identity&sc_geo=GLOBAL&sc_outcome=awareness&trk=_TWITTER&sc_content=security_blog_s3_bucket_policies&linkId=48927547)
