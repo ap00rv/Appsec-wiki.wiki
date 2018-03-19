@@ -1,13 +1,19 @@
-[http://blog.portswigger.net/](http://blog.portswigger.net/) 
-
-[https://software-security.sans.org/blog](https://software-security.sans.org/blog)
+[PortSwigger Blog](http://blog.portswigger.net/) 
 
 [NCC group blog](https://www.nccgroup.trust/us/about-us/newsroom-and-events/blog/)
 
 [nvisium blog](https://nvisium.com/blog/)
 
-[https://thehackerblog.com/](https://thehackerblog.com/)
+[Matthew Bryant's blog](https://thehackerblog.com/)
 
 [Bug bounty forum AMAs](https://bugbountyforum.com/blogs/)
 
+[Cure53 publications](https://cure53.de/#publications)
 
+[Dropbox security blog](https://blogs.dropbox.com/tech/category/security/)
+
+[Cloudflare blog](https://blog.cloudflare.com/tag/security/)
+
+[Detectify blog](https://labs.detectify.com/category/writeups/)
+
+[SANS Appsec Blog](https://software-security.sans.org/blog)
