@@ -22,6 +22,6 @@
 
 [https://www.amazon.com/Bulletproof-SSL-TLS-Understanding-Applications/dp/1907117040](https://www.amazon.com/Bulletproof-SSL-TLS-Understanding-Applications/dp/1907117040)
 
-##NoStarch Press collection 
+## NoStarch Press collection 
 
 [https://nostarch.com/catalog/security](https://nostarch.com/catalog/security)
