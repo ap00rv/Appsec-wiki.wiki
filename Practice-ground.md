@@ -11,3 +11,5 @@
 
 
 * [Vulnerable Node application](https://github.com/nVisium/goat.js) 
+
+* [PentesterLab exercises - paid subscription service](https://pentesterlab.com) 
