@@ -1,0 +1,23 @@
+ * https://blog.cloudflare.com/padding-oracles-and-the-decline-of-cbc-mode-ciphersuites/
+*  https://blog.cloudflare.com/tls-1-3-overview-and-q-and-a/
+*  https://blog.cloudflare.com/killing-rc4-the-long-goodbye/
+*  https://blog.cloudflare.com/staying-on-top-of-tls-attacks/
+*  https://blog.cloudflare.com/why-its-harder-to-forge-a-sha-1-certificate-than-it-is-to-find-a-sha-1-collision/
+*  https://blog.cloudflare.com/how-to-build-your-own-public-key-infrastructure/
+*  https://blog.cloudflare.com/a-relatively-easy-to-understand-primer-on-elliptic-curve-cryptography/
+*  https://blog.cloudflare.com/ecdsa-the-digital-signature-algorithm-of-a-better-internet/
+*  https://blog.cloudflare.com/ensuring-randomness-with-linuxs-random-number-generator/
+*  https://blog.cloudflare.com/how-the-nsa-may-have-put-a-backdoor-in-rsas-cryptography-a-technical-primer/
+*  https://blog.cloudflare.com/high-reliability-ocsp-stapling/
+*  https://blog.cloudflare.com/tls-nonce-nse/
+*  https://blog.cloudflare.com/answering-the-critical-question-can-you-get-private-ssl-keys-using-heartbleed/
+*  https://blog.cloudflare.com/dnssec-an-introduction/
+*  https://www.cloudflare.com/dns/dnssec/how-dnssec-works/
+*  https://blog.cloudflare.com/dnssec-complexities-and-considerations/
+*  https://www.cloudflare.com/dns/dnssec/root-signing-ceremony/
+*  https://blog.cloudflare.com/understanding-our-cache-and-the-web-cache-deception-attack/
+*  https://blog.cloudflare.com/an-introduction-to-javascript-based-ddos/
+*  https://blog.cloudflare.com/ssdp-100gbps/
+*  https://blog.cloudflare.com/reflections-on-reflections/
+*  https://blog.cloudflare.com/deep-inside-a-dns-amplification-ddos-attack/
+*  https://blog.cloudflare.com/padding-oracles-and-the-decline-of-cbc-mode-ciphersuites/
