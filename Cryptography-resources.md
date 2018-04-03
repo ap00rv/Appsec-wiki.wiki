@@ -1,0 +1,11 @@
+> Crypto should stand for ~~cryptocurrency~~ cryptography - an extremely valuable tool that can protect democracies and individual privacy  
+
+
+
+* [Cryptopals Crypto challenges](https://cryptopals.com/)
+
+* [Stanford University Cryptography course](https://www.coursera.org/learn/crypto)
+
+* [Stanford Universiry Cryptography book](https://crypto.stanford.edu/~dabo/cryptobook/)
+
+* [Crypto 101 book](https://www.crypto101.io/)
