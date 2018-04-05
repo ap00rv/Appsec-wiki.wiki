@@ -16,3 +16,5 @@
 * [LazyDroid - bash script for testing automation](https://github.com/nccgroup/LazyDroid) 
 
 * [Linux Distro for android testing](https://santoku-linux.com/)
+
+* [Extract endpoints from an APK - requires apktool](https://github.com/UltimateHackers/Diggy/blob/master/diggy.sh)
