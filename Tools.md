@@ -2,6 +2,8 @@
 
 [massdns- a fast subdomain bruteforcing tool](https://github.com/blechschmidt/massdns)
 
+[findsubdomains.com -search for subdomains for any website](https://findsubdomains.com/)
+
 
 ## Tools and Burp/ZAP extension for web
 
@@ -15,6 +17,8 @@
 * [A tool for testing race conditions](https://github.com/insp3ctre/race-the-web)
 
 * [Single Page Application (SPA) crawler](https://github.com/segment-srl/htcap)
+
+* [Chrome extension to test for XSS](https://github.com/bugbountyforum/XSS-Radar)
 
 * [Record your screen, network traffic & JavaScript logs
 and screenshot sessions too](https://www.bugreplay.com/)
