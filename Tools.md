@@ -4,6 +4,7 @@
 
 [findsubdomains.com -search for subdomains for any website](https://findsubdomains.com/)
 
+[Search for TLS certificates in public logs](https://transparencyreport.google.com)
 
 ## Tools and Burp/ZAP extension for web
 
