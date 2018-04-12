@@ -8,6 +8,8 @@
 
 [Bug bounty forum AMAs](https://bugbountyforum.com/blogs/)
 
+[Google Project Zero](https://googleprojectzero.blogspot.com/)
+
 [Cure53 publications](https://cure53.de/#publications)
 
 [Dropbox security blog](https://blogs.dropbox.com/tech/category/security/)
