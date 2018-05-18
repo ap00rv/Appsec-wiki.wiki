@@ -9,3 +9,5 @@
 * [Stanford Universiry Cryptography book](https://crypto.stanford.edu/~dabo/cryptobook/)
 
 * [Crypto 101 book](https://www.crypto101.io/)
+
+* [Serious Cryptography book](https://nostarch.com/seriouscrypto)
