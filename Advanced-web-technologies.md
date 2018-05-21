@@ -5,3 +5,7 @@
 [Deploying Content Security Policy - DropBox case study](https://blogs.dropbox.com/tech/2015/09/on-csp-reporting-and-filtering/)
 
 [Managing AWS account access - Segment blog](https://segment.com/blog/secure-access-to-100-aws-accounts/)
+
+[websockets Security Cheat Sheet](https://www.owasp.org/index.php/HTML5_Security_Cheat_Sheet?#WebSockets)
+
+[websockets introduction](https://gist.github.com/subudeepak/9897212)
