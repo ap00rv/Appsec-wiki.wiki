@@ -1,4 +1,6 @@
-- [real time web platform tests](https://wpt.fyi/)
+- [real time web platform tests dashboard](https://wpt.fyi/)
+
+- [web platform tests for your browser](https://w3c-test.org)
 
 - [MS Edge platform status](https://developer.microsoft.com/en-us/microsoft-edge/platform/status/)
 
