@@ -10,3 +10,5 @@
 [Search for TLS certificates in public logs](https://transparencyreport.google.com)
 
 [TLS 1.3 draft](https://tlswg.github.io/tls13-spec/draft-ietf-tls-tls13.html#rfc.section.1)
+
+[What HPKP is but isn't - detectify blog](https://labs.detectify.com/2016/07/05/what-hpkp-is-but-isnt/)
