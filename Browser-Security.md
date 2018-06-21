@@ -5,3 +5,5 @@
 * [Site isolation documentation for Chrome](https://www.chromium.org/developers/design-documents/site-isolation)
 
 * [Chromium Security Architecture](http://seclab.stanford.edu/websec/chromium/chromium-security-architecture.pdf)
+
+* [Timing attacks on modern web - paper](https://tom.vg/papers/timing-attacks_ccs2015.pdf)
