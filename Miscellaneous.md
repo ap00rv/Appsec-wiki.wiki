@@ -1,8 +1,6 @@
-# DNS rebinding paper
-
 [DNS rebinding paper from Stanford University ](https://crypto.stanford.edu/dns/dns-rebinding.pdf) 
 
-
+[SELinux Visual Guide](https://opensource.com/business/13/11/selinux-policy-guide)
 
 ## Tools
 
