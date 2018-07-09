@@ -14,3 +14,5 @@ Burp Suite is an excellent tool for web and mobile application security testing.
 * [Burp extender for web cache deception attacks](https://www.trustwave.com/Resources/SpiderLabs-Blog/Airachnid--Web-Cache-Deception-Burp-Extender/)
 
 * [AutoRepeater - Automated HTTP request repeater ](https://github.com/nccgroup/AutoRepeater)
+
+* [Java Deserialization Scanner](https://github.com/federicodotta/Java-Deserialization-Scanner)
