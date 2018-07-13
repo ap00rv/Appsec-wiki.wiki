@@ -7,3 +7,5 @@
 [HTTP/2 proxy tool-converts to HTTP/1.1 etc](https://nghttp2.org/documentation/nghttpx-howto.html)
 
 [Regular expression test online](https://regex101.com/)
+
+[Dangers of dynamic JavaScript files - XSSI attacks ](https://www.usenix.org/system/files/conference/usenixsecurity15/sec15-paper-lekies.pdf)
