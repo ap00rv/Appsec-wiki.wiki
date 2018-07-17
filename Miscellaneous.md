@@ -10,3 +10,5 @@
 
 [Regular expression test online](https://regex101.com/)
 
+[Burp Extension to detect dynamic JS files](https://github.com/luh2/DetectDynamicJS)
+
