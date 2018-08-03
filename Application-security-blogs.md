@@ -4,8 +4,6 @@
 
 [nvisium blog](https://nvisium.com/blog/)
 
-[Matthew Bryant's blog](https://thehackerblog.com/)
-
 [Bug bounty forum AMAs](https://bugbountyforum.com/blogs/)
 
 [Google Project Zero](https://googleprojectzero.blogspot.com/)
@@ -19,3 +17,7 @@
 [Detectify blog](https://labs.detectify.com/category/writeups/)
 
 [SANS Appsec Blog](https://software-security.sans.org/blog)
+
+[Latacora Blog](https://latacora.micro.blog/archive/)
+
+[Matthew Bryant's blog](https://thehackerblog.com/)
