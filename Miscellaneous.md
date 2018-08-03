@@ -6,6 +6,8 @@
 
 [Chrome Extension Security Audit Guide](https://thehackerblog.com/kicking-the-rims-a-guide-for-securely-writing-and-auditing-chrome-extensions/)
 
+[Padding Oracle Attack basics](https://blog.gdssecurity.com/labs/2010/9/14/automated-padding-oracle-attacks-with-padbuster.html)
+
 ## Tools
 
 [HTTP/2 proxy tool-converts to HTTP/1.1 etc](https://nghttp2.org/documentation/nghttpx-howto.html)
