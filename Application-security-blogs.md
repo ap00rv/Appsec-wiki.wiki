@@ -21,3 +21,5 @@
 [Latacora Blog](https://latacora.micro.blog/archive/)
 
 [Matthew Bryant's blog](https://thehackerblog.com/)
+
+[Adam Langley's Blog](https://www.imperialviolet.org/)
