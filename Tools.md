@@ -50,7 +50,7 @@ and screenshot sessions too](https://www.bugreplay.com/)
 
 * [Burp extender for web cache deception attacks](https://www.trustwave.com/Resources/SpiderLabs-Blog/Airachnid--Web-Cache-Deception-Burp-Extender/)
 
-
+* [CyberChef from GCHQ](https://gchq.github.io/CyberChef/)
 
 ***
 
