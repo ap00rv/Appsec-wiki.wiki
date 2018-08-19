@@ -12,4 +12,8 @@
 
 * [Vulnerable Node application](https://github.com/nVisium/goat.js) 
 
+* [Container CTF](https://contained.af/)
+
+* [AWS CTF](http://flaws.cloud/)
+
 * [PentesterLab exercises - paid subscription service](https://pentesterlab.com) 
