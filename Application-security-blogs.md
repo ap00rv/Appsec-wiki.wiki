@@ -1,3 +1,5 @@
+## Company blogs
+
 [PortSwigger Blog](http://blog.portswigger.net/) 
 
 [NCC group blog](https://www.nccgroup.trust/us/about-us/newsroom-and-events/blog/)
@@ -20,8 +22,14 @@
 
 [Latacora Blog](https://latacora.micro.blog/archive/)
 
+[Thinkst Blog](http://blog.thinkst.com/)
+
+## Security engineers' blogs
+
 [Matthew Bryant's blog](https://thehackerblog.com/)
 
 [Adam Langley's Blog](https://www.imperialviolet.org/)
 
-[Thinkst Blog](http://blog.thinkst.com/)
+[lcamtuf's blog](https://lcamtuf.blogspot.com/)
+
+[Chris Palmer's blog](https://noncombatant.org)
