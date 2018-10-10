@@ -5,7 +5,10 @@
 ## Articles/ Blogs 
 
 * [Intercepting HTTPS traffic of Android Nougat Applications](https://serializethoughts.com/2016/09/10/905/)
+
 * [official android security documentation](https://source.android.com/security/)
+
+* [Using Frida on a non-rooted device](https://koz.io/using-frida-on-android-without-root/)
 
 ## Tools 
 
