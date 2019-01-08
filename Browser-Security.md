@@ -7,3 +7,7 @@
 * [Chromium Security Architecture](http://seclab.stanford.edu/websec/chromium/chromium-security-architecture.pdf)
 
 * [Timing attacks on modern web - paper](https://tom.vg/papers/timing-attacks_ccs2015.pdf)
+
+* [Chrome Extension architecture paper](http://webblaze.cs.berkeley.edu/papers/Extensions.pdf)
+
+* [A guide for securely writing and auditing Chrome extensions](https://thehackerblog.com/kicking-the-rims-a-guide-for-securely-writing-and-auditing-chrome-extensions/index.html)
