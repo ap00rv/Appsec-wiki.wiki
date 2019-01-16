@@ -11,7 +11,7 @@
 ## Web articles 
 
 ***
-
+[CSP deployment guide from google](https://csp.withgoogle.com/docs/why-csp.html)
 
 
 
