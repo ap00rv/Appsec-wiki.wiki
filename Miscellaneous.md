@@ -10,6 +10,8 @@
 
 [Electron framework security checklist](https://www.blackhat.com/docs/us-17/thursday/us-17-Carettoni-Electronegativity-A-Study-Of-Electron-Security-wp.pdf)
 
+[File Upload security controls](https://threadreaderapp.com/thread/1023976897661870083.html)
+
 ## Tools
 
 [HTTP/2 proxy tool-converts to HTTP/1.1 etc](https://nghttp2.org/documentation/nghttpx-howto.html)
