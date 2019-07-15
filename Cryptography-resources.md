@@ -11,3 +11,9 @@
 * [Crypto 101 book](https://www.crypto101.io/)
 
 * [Serious Cryptography book](https://nostarch.com/seriouscrypto)
+
+
+
+***
+
+* [You don't want XTS](https://sockpuppet.org/blog/2014/04/30/you-dont-want-xts/)
